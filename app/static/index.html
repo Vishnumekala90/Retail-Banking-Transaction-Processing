@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Retail Banking Transaction Processor</title>
+    <style>
+        body { font-family: Arial; margin: 40px; }
+        h1 { color: #333; }
+        .section { margin-bottom: 30px; border: 1px solid #ccc; padding: 20px; border-radius: 5px; }
+        button { padding: 10px 20px; background: #007bff; color: white; border: none; border-radius: 3px; cursor: pointer; }
+        button:hover { background: #0056b3; }
+        #file-info, #summary { margin-top: 20px; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+    <h1>Retail Banking Transaction Processor</h1>
+
+    <div class="section">
+        <h2>Upload JSON File</h2>
+        <input type="file" id="fileInput" accept=".json">
+        <button onclick="uploadFile()">Upload and Process</button>
+        <div id="uploadResult"></div>
+    </div>
+
+    <div class="section">
+        <h2>Overall Summary</h2>
+        <button onclick="loadOverallSummary()">Refresh Overall Summary</button>
+        <div id="overallSummary"></div>
+    </div>
+
+    <div class="section">
+        <h2>File-wise Summary</h2>
+        <label for="fileId">Enter File ID:</label>
+        <input type="text" id="fileId" placeholder="e.g., batch_001">
+        <button onclick="loadFileSummary()">Get Summary</button>
+        <div id="fileSummary"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

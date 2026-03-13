@@ -1,0 +1,134 @@
+{
+  "file_id": "batch_006",
+  "generated_date": "2025-03-14T14:00:00Z",
+  "transactions": [
+    {
+      "transaction_id": "txn_6001",
+      "timestamp": "2025-03-14T13:10:00Z",
+      "amount": 9.99,
+      "currency": "USD",
+      "customer": {
+        "customer_id": "cust_601",
+        "name": "Liam Brown",
+        "email": "liam.b@example.com",
+        "phone": "+15551239876"
+      },
+      "account": {
+        "account_id": "acc_6001",
+        "account_number": "6001001",
+        "account_type": "checking",
+        "balance": 800.00,
+        "customer": {
+          "customer_id": "cust_601",
+          "name": "Liam Brown",
+          "email": "liam.b@example.com",
+          "phone": "+15551239876"
+        }
+      },
+      "merchant": {
+        "merchant_id": "mer_601",
+        "name": "Netflix",
+        "category": {
+          "category_id": "cat_601",
+          "name": "Streaming"
+        }
+      }
+    },
+    {
+      "transaction_id": "txn_6002",
+      "timestamp": "2025-03-14T15:30:00Z",
+      "amount": 65.30,
+      "currency": "USD",
+      "customer": {
+        "customer_id": "cust_602",
+        "name": "Mia Garcia",
+        "email": "mia.g@example.com",
+        "phone": "+15558765432"
+      },
+      "account": {
+        "account_id": "acc_6002",
+        "account_number": "6002002",
+        "account_type": "savings",
+        "balance": 5500.00,
+        "customer": {
+          "customer_id": "cust_602",
+          "name": "Mia Garcia",
+          "email": "mia.g@example.com",
+          "phone": "+15558765432"
+        }
+      },
+      "merchant": {
+        "merchant_id": "mer_602",
+        "name": "Home Depot",
+        "category": {
+          "category_id": "cat_602",
+          "name": "Home Improvement"
+        }
+      }
+    },
+    {
+      "transaction_id": "txn_6003",
+      "timestamp": "2025-03-14T17:45:00Z",
+      "amount": 120.00,
+      "currency": "USD",
+      "customer": {
+        "customer_id": "cust_601",
+        "name": "Liam Brown",
+        "email": "liam.b@example.com",
+        "phone": "+15551239876"
+      },
+      "account": {
+        "account_id": "acc_6001",
+        "account_number": "6001001",
+        "account_type": "checking",
+        "balance": 680.00,
+        "customer": {
+          "customer_id": "cust_601",
+          "name": "Liam Brown",
+          "email": "liam.b@example.com",
+          "phone": "+15551239876"
+        }
+      },
+      "merchant": {
+        "merchant_id": "mer_603",
+        "name": "Uber",
+        "category": {
+          "category_id": "cat_603",
+          "name": "Transportation"
+        }
+      }
+    },
+    {
+      "transaction_id": "txn_6004",
+      "timestamp": "2025-03-14T18:20:00Z",
+      "amount": 45.50,
+      "currency": "USD",
+      "customer": {
+        "customer_id": "cust_603",
+        "name": "Noah Wilson",
+        "email": "noah.w@example.com",
+        "phone": "+15557654329"
+      },
+      "account": {
+        "account_id": "acc_6003",
+        "account_number": "6003003",
+        "account_type": "credit",
+        "balance": 200.00,
+        "customer": {
+          "customer_id": "cust_603",
+          "name": "Noah Wilson",
+          "email": "noah.w@example.com",
+          "phone": "+15557654329"
+        }
+      },
+      "merchant": {
+        "merchant_id": "mer_502",
+        "name": "Starbucks",
+        "category": {
+          "category_id": "cat_502",
+          "name": "Coffee Shop"
+        }
+      }
+    }
+  ]
+}

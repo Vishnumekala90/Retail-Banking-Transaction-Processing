@@ -1,0 +1,38 @@
+{
+  "file_id": "batch_003",
+  "generated_date": "2025-03-13T12:00:00Z",
+  "transactions": [
+    {
+      "transaction_id": "txn_3001",
+      "timestamp": "2025-03-13T12:00:00Z",
+      "amount": 123.45,
+      "currency": "USD",
+      "customer": {
+        "customer_id": "cust_301",
+        "name": "Alice Brown",
+        "email": "alice@example.com",
+        "phone": "9876543210"
+      },
+      "account": {
+        "account_id": "acc_3001",
+        "account_number": "ACC3001",
+        "account_type": "savings",
+        "balance": 5000.00,
+        "customer": {
+          "customer_id": "cust_301",
+          "name": "Alice Brown",
+          "email": "alice@example.com",
+          "phone": "9876543210"
+        }
+      },
+      "merchant": {
+        "merchant_id": "mer_301",
+        "name": "Walmart",
+        "category": {
+          "category_id": "cat_301",
+          "name": "Retail"
+        }
+      }
+    }
+  ]
+}

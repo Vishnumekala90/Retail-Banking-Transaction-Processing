@@ -1,0 +1,102 @@
+{
+  "file_id": "batch_005",
+  "generated_date": "2025-03-14T09:00:00Z",
+  "transactions": [
+    {
+      "transaction_id": "txn_5001",
+      "timestamp": "2025-03-14T08:15:00Z",
+      "amount": 120.50,
+      "currency": "USD",
+      "customer": {
+        "customer_id": "cust_501",
+        "name": "Olivia Martinez",
+        "email": "olivia.m@example.com",
+        "phone": "+15551234567"
+      },
+      "account": {
+        "account_id": "acc_5001",
+        "account_number": "5001001",
+        "account_type": "checking",
+        "balance": 2750.00,
+        "customer": {
+          "customer_id": "cust_501",
+          "name": "Olivia Martinez",
+          "email": "olivia.m@example.com",
+          "phone": "+15551234567"
+        }
+      },
+      "merchant": {
+        "merchant_id": "mer_501",
+        "name": "Target",
+        "category": {
+          "category_id": "cat_501",
+          "name": "Retail"
+        }
+      }
+    },
+    {
+      "transaction_id": "txn_5002",
+      "timestamp": "2025-03-14T09:45:00Z",
+      "amount": 35.75,
+      "currency": "USD",
+      "customer": {
+        "customer_id": "cust_502",
+        "name": "Ethan Johnson",
+        "email": "ethan.j@example.com",
+        "phone": "+15557654321"
+      },
+      "account": {
+        "account_id": "acc_5002",
+        "account_number": "5002002",
+        "account_type": "savings",
+        "balance": 10200.00,
+        "customer": {
+          "customer_id": "cust_502",
+          "name": "Ethan Johnson",
+          "email": "ethan.j@example.com",
+          "phone": "+15557654321"
+        }
+      },
+      "merchant": {
+        "merchant_id": "mer_502",
+        "name": "Starbucks",
+        "category": {
+          "category_id": "cat_502",
+          "name": "Coffee Shop"
+        }
+      }
+    },
+    {
+      "transaction_id": "txn_5003",
+      "timestamp": "2025-03-14T11:20:00Z",
+      "amount": 250.00,
+      "currency": "USD",
+      "customer": {
+        "customer_id": "cust_503",
+        "name": "Sophia Lee",
+        "email": "sophia.l@example.com",
+        "phone": "+15559876543"
+      },
+      "account": {
+        "account_id": "acc_5003",
+        "account_number": "5003003",
+        "account_type": "credit",
+        "balance": -450.00,
+        "customer": {
+          "customer_id": "cust_503",
+          "name": "Sophia Lee",
+          "email": "sophia.l@example.com",
+          "phone": "+15559876543"
+        }
+      },
+      "merchant": {
+        "merchant_id": "mer_503",
+        "name": "Walmart",
+        "category": {
+          "category_id": "cat_501",
+          "name": "Retail"
+        }
+      }
+    }
+  ]
+}
